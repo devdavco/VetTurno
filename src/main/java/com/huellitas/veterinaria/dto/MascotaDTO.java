@@ -1,5 +1,7 @@
 package com.huellitas.veterinaria.dto;
 
+import com.huellitas.veterinaria.model.Mascota;
+
 import java.time.LocalDateTime;
 import java.util.List;
 
@@ -11,13 +13,13 @@ public class MascotaDTO {
     private Long propietarioId;
     private String propietarioNombre;
 
-    public MascotaDTO(Long id, String nombre, String especie, String raza, Long propietarioId, String propietarioNombre ) {
-        this.id = id;
-        this.nombre = nombre;
-        this.especie = especie;
-        this.raza = raza;
-        this.propietarioId = propietarioId;
-        this.propietarioNombre = propietarioNombre;
+    public MascotaDTO(Mascota mascota ) {
+        this.id = mascota.getId();
+        this.nombre = mascota.getNombre();
+        this.especie = mascota.getEspecie();
+        this.raza = mascota.getRaza();
+        this.propietarioId = mascota.getPropietario().getId();
+        this.propietarioNombre = mascota.getPropietario().getNombre();
 
     }
 

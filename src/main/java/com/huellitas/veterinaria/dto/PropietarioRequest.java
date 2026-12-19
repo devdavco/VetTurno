@@ -1,8 +1,14 @@
 package com.huellitas.veterinaria.dto;
 
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+
 public class PropietarioRequest {
+    @NotBlank(message = "El nombre es obligatorio")
     private String nombre;
+    @NotBlank(message = "El telefono es obligatorio")
     private String telefono;
+    @Email(message = "El correo no tiene un formato válido")
     private String email;
 
     public PropietarioRequest() {

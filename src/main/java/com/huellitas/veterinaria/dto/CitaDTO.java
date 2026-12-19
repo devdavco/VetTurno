@@ -1,5 +1,9 @@
 package com.huellitas.veterinaria.dto;
 
+import com.huellitas.veterinaria.model.Mascota;
+import com.huellitas.veterinaria.model.Propietario;
+import com.huellitas.veterinaria.model.Veterinario;
+
 import java.time.LocalDateTime;
 
 public class CitaDTO {
@@ -10,13 +14,13 @@ public class CitaDTO {
     private String propietario;
     private String veterinario;
 
-    public CitaDTO(Long id, LocalDateTime fechaHora, String motivo, String mascota, String propietario, String veterinario) {
+    public CitaDTO(Long id, LocalDateTime fechaHora, String motivo, Mascota mascota, Propietario propietario, Veterinario veterinario) {
         this.id = id;
         this.fechaHora = fechaHora;
         this.motivo = motivo;
-        this.mascota = mascota;
-        this.propietario = propietario;
-        this.veterinario = veterinario;
+        this.mascota = mascota.getNombre();
+        this.propietario = propietario.getNombre();
+        this.veterinario = veterinario.getNombre();
     }
 
     public Long getId() {
