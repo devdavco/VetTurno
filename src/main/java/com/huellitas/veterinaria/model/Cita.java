@@ -12,6 +12,7 @@ public class Cita {
     private Long id;
 
     private LocalDateTime fechaHora;
+
     private String motivo;
 
     @ManyToOne

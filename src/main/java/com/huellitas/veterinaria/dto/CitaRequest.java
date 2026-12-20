@@ -1,11 +1,23 @@
 package com.huellitas.veterinaria.dto;
 
+import jakarta.validation.constraints.Future;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
 import java.time.LocalDateTime;
 
 public class CitaRequest {
+
+    @NotNull(message = "La fecha y hora son obligatorias")
+    @Future(message = "La fecha de la cita debe ser futura")
     private LocalDateTime fechaHora;
+
+    @NotBlank(message = "El motivo de la cita es obligatorio")
     private String motivo;
+
+    @NotNull(message = "El ID de la mascota es obligatorio")
     private Long mascotaId;
+
+    @NotNull(message = "El ID del veterinario es obligatorio")
     private Long veterinarioId;
 
     public CitaRequest() {
