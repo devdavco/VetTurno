@@ -2,14 +2,11 @@ package com.huellitas.veterinaria.controller;
 
 import com.huellitas.veterinaria.dto.MascotaDTO;
 import com.huellitas.veterinaria.dto.MascotaRequest;
-import com.huellitas.veterinaria.dto.PropietarioDTO;
-import com.huellitas.veterinaria.dto.PropietarioRequest;
 import com.huellitas.veterinaria.model.Mascota;
 import com.huellitas.veterinaria.model.Propietario;
 import com.huellitas.veterinaria.service.MascotaService;
 import com.huellitas.veterinaria.service.PropietarioService;
 import jakarta.validation.Valid;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -17,7 +14,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("api/mascotas")
+@RequestMapping("/api/mascotas")
 public class MascotaController {
     private final MascotaService mascotaService;
     private final PropietarioService propietarioService;

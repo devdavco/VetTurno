@@ -5,7 +5,6 @@ import jakarta.validation.constraints.NotBlank;
 
 public class VeterinarioDTO {
     private Long id;
-    @NotBlank(message = "El nombre es obligatorio")
     private String nombre;
     private String especialidad;
 

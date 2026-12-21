@@ -1,15 +1,23 @@
 package com.huellitas.veterinaria.dto;
 
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+
 public class RegistroRequest {
+    @NotBlank
+    @Email
     private String email;
+    @NotBlank
+    @Size(min = 6)
     private String password;
 
     public RegistroRequest() {
     }
 
-    public RegistroRequest(String password, String email) {
-        this.password = password;
+    public RegistroRequest(String email, String password) {
         this.email = email;
+        this.password = password;
     }
 
     public String getEmail() {

@@ -1,7 +1,6 @@
 package com.huellitas.veterinaria.model;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.NotNull;
 
 import java.util.ArrayList;
 import java.util.List;
